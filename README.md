@@ -10,5 +10,7 @@
 
 字典文件位于：dic，可根据需求自定义字典
 
+./LuckyScan -h 10.1.1.1/24 -s smb
+
 <img width="469" alt="image" src="https://user-images.githubusercontent.com/19258899/173013054-9fa3dc9b-7e54-4a58-8911-40fc6bbe515e.png">
 
